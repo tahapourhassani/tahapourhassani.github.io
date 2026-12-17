@@ -63,31 +63,29 @@ function SocialLinks() {
   return <nav className="social-icons" aria-label="Social profiles">{socialProfiles.map(profile => <a key={profile.name} href={profile.url} target="_blank" rel="noopener noreferrer" aria-label={`${profile.name} (opens in a new tab)`} title={profile.name}><SocialIcon name={profile.icon} /></a>)}</nav>
 }
 
+function Engineering({ onViewResearch }) {
+  return <section id="engineering" className="resume wrap" aria-labelledby="engineering-title"><div className="section-top"><div><p className="eyebrow">02 / Technical work</p><h2 id="engineering-title">Engineering <em>Projects</em></h2></div></div><div className="engineering-grid visible-engineering"><article><h4>Automated Timetable-to-Calendar Sync</h4><p className="resume-date">Python · Playwright · Google Calendar API · GitHub Actions</p><p>Automated timetable extraction and synchronization with Google Calendar on a three-hour schedule. Handles recurring events, prevents duplicates and validates data before calendar updates. Migrated the local workflow to GitHub Actions, using encrypted secrets and unattended OAuth token refresh.</p></article><article><h4>Networking Projects</h4><p className="resume-date">Python sockets</p><h5>Round-Trip Time Measurement Tool</h5><p>Created a client-server tool to measure response times and explore network latency.</p><h5>Proxy Server</h5><p>Developed a basic proxy server with request filtering and logging.</p></article><article><h4>Warehouse Management System</h4><p className="resume-date">Class project · Python</p><p>Built a system for tracking inventory and orders, with a simple database schema and features for querying and updating stock.</p></article><article><h4>AVR Microcontroller Systems</h4><p className="resume-date">Course project · C, CodeVision, Proteus</p><p>Developed and simulated control systems including temperature sensing, traffic lights, clocks, timers and a digital door lock.</p></article><article className="research-project"><p className="resume-date">Academic research communication</p><h4>Biomedical NLP for Cancer Research</h4><p>Researched, synthesised and presented an existing Microsoft/Miroculus study on extracting miRNA–gene relationships from biomedical literature. Recognised as a top project by the Head of Computer Engineering at Islamic Azad University, Tabriz. The model and reported results belong to the original study.</p><button className="button secondary" onClick={onViewResearch}>View presentation</button></article></div></section>
+}
+
 function Resume() {
-  return <section id="resume" className="resume wrap" aria-labelledby="resume-title">
-    <div className="section-top resume-heading"><div><p className="eyebrow">03 / Resume</p><h2 id="resume-title">Experience &amp; <em>Education</em></h2></div><a className="button secondary" href={cvUrl} download>Download CV <span aria-hidden="true">↓</span><span className="sr-only"> (PDF)</span></a></div>
-    <div className="resume-grid">
-      <div className="resume-column">
-        <h3 className="resume-label">Professional experience</h3>
-        <article className="resume-entry"><p className="resume-date">2025–2026 <span> / ASA Advertising Agency</span></p><h4>Digital Content Producer<br />&amp; AI Content Creator</h4><ul><li>Created social media content within an agency serving more than 20 clients across various industries.</li><li>Produced social media posts and Instagram reels, including AI-assisted content.</li><li>Designed large-format billboards displayed around the city.</li></ul></article>
-        <article className="resume-entry"><p className="resume-date">2024 <span> / Ata Varagh Azarbaijan · Tabriz, Iran</span></p><h4>Internship</h4><p>Internship involving an online examination system.</p></article>
-        <h3 className="resume-label">Education</h3>
+  return <section id="resume" className="resume wrap" aria-labelledby="resume-title"><div className="section-top resume-heading"><div><p className="eyebrow">03 / Education & capabilities</p><h2 id="resume-title">Education &amp; <em>Skills</em></h2></div><a className="button secondary" href={cvUrl} download>Download CV <span className="sr-only"> (PDF)</span></a></div><div className="resume-grid"><div className="resume-column">        <h3 className="resume-label">Education</h3>
         <article className="resume-entry"><p className="resume-date">September 2026–September 2027 <span> / Expected</span></p><h4>Master’s in Telecommunication and Network <span className="degree-level">M1</span></h4><p>Le Cnam · Paris, France</p></article>
         <article className="resume-entry"><p className="resume-date">2020–2025</p><h4>B.Sc. Computer Engineering<br />– Information Technology</h4><p>Islamic Azad University · Tabriz, Iran</p></article>
-      </div>
-      <div className="resume-column">
-        <h3 className="resume-label">Skills</h3>
+</div><div className="resume-column">        <h3 className="resume-label">Skills</h3>
         <dl className="skill-list"><div><dt>Programming</dt><dd>Python; C for AVR projects. Familiarity with C++ and C#.</dd></div><div><dt>Web &amp; data</dt><dd>WordPress theme editing, plugins and content design; MySQL.</dd></div><div><dt>Creative</dt><dd>AI image and video generation for social media and content creation.</dd></div><div><dt>Tools</dt><dd>VS Code, Navicat, Cisco Packet Tracer, CodeVision, Proteus, Microsoft Office; basic Adobe Photoshop.</dd></div></dl>
         <h3 className="resume-label" id="languages-title">Languages</h3>
         <dl className="language-list" aria-labelledby="languages-title"><div><dt>Persian</dt><dd>Native</dd></div><div><dt>Turkish</dt><dd>Native</dd></div><div><dt>English</dt><dd>Fluent</dd></div><div><dt>French</dt><dd>Basic</dd></div><div><dt>German</dt><dd>Basic</dd></div></dl>
-        <h3 className="resume-label">Leadership &amp; honors</h3>
+</div></div></section>
+}
+
+function Experience() {
+  return <section id="experience" className="resume wrap" aria-labelledby="experience-title"><div className="section-top"><div><p className="eyebrow">04 / Experience</p><h2 id="experience-title">Experience &amp; <em>Leadership</em></h2></div></div><div className="resume-grid"><div className="resume-column">        <h3 className="resume-label">Professional experience</h3>
+        <article className="resume-entry"><p className="resume-date">2025–2026 <span> / ASA Advertising Agency</span></p><h4>Digital Content Producer<br />&amp; AI Content Creator</h4><ul><li>Created social media content within an agency serving more than 20 clients across various industries.</li><li>Produced social media posts and Instagram reels, including AI-assisted content.</li><li>Designed large-format billboards displayed around the city.</li></ul></article>
+        <article className="resume-entry"><p className="resume-date">2024 <span> / Ata Varagh Azarbaijan · Tabriz, Iran</span></p><h4>Internship</h4><p>Internship involving an online examination system.</p></article>
+</div><div className="resume-column">        <h3 className="resume-label">Leadership &amp; honors</h3>
         <article className="resume-entry"><p className="resume-date">2023–2025</p><h4>Head of Computer Engineering Scientific Association</h4><p>Islamic Azad University, Tabriz. Organised student workshops, seminars and academic events; coordinated student teams and communications.</p></article>
         <article className="resume-entry"><p className="resume-date">11th RINOTEX Technology Exhibition</p><h4>Selected University Representative</h4><p>Selected to represent Islamic Azad University, Tabriz.</p></article>
-      </div>
-    </div>
-    <div className="academic-project"><div><p className="eyebrow">Final academic project</p><h3>Biomedical NLP<br /><em>for Cancer Research</em></h3><span className="recognition-tag">Recognised as a top project</span></div><div><p>Studied and presented a Microsoft/Miroculus case study on extracting miRNA–gene relationships from biomedical literature, explaining distant supervision, text features and logistic regression.</p><p>Recognised as a top project by the Head of Computer Engineering at Islamic Azad University, Tabriz. My contribution was research synthesis and presentation of the existing study’s methods and findings.</p><a className="text-link" href="#work">Explore the project <Arrow /></a></div></div>
-    <details className="engineering-details"><summary>Engineering projects <span aria-hidden="true">+</span></summary><div className="engineering-grid"><article><h4>Automated Timetable-to-Calendar Sync</h4><p className="resume-date">Python · Playwright · Google Calendar API · GitHub Actions</p><p>Automated timetable extraction and synchronization with Google Calendar on a three-hour schedule. Handles recurring events, prevents duplicates and validates data before calendar updates. Migrated the local workflow to GitHub Actions, using encrypted secrets and unattended OAuth token refresh.</p></article><article><h4>AVR Microcontroller Systems</h4><p className="resume-date">Course project · C, CodeVision, Proteus</p><p>Developed and simulated control systems including temperature sensing, traffic lights, clocks, timers and a digital door lock.</p></article><article><h4>Warehouse Management System</h4><p className="resume-date">Class project · Python</p><p>Built a system for tracking inventory and orders, with a simple database schema and features for querying and updating stock.</p></article><article><h4>Round-Trip Time Measurement Tool</h4><p className="resume-date">Class project · Python sockets</p><p>Created a client-server tool to measure response times and explore network latency.</p></article><article><h4>Proxy Server</h4><p className="resume-date">Personal project · Python sockets</p><p>Developed a basic proxy server with request filtering and logging.</p></article></div></details>
-  </section>
+</div></div></section>
 }
 
 function App() {
@@ -99,7 +97,7 @@ function App() {
     <a className="skip-link" href="#main">Skip to content</a>
     <header className="header wrap">
       <a className="wordmark" href="#" aria-label="Taha Pourhassani home">TP<span>.</span></a>
-      <nav aria-label="Main navigation"><a href="#work">Selected work</a><a href="#about">About</a><a href="#resume">Resume</a><a className="nav-contact" href="#contact">Let’s connect</a></nav>
+      <nav aria-label="Main navigation"><a href="#about">About</a><a href="#engineering">Projects</a><a href="#resume">Resume</a><a className="nav-contact" href="#contact">Let’s connect</a></nav>
     </header>
     <main id="main">
       <section className="hero" aria-labelledby="hero-title">
@@ -110,17 +108,21 @@ function App() {
             <h1 id="hero-title">Taha<br /><span>Pourhassani</span></h1>
             <p className="headline">Computer Engineer <span>|</span> Generative AI &amp; Visual Media Producer</p>
             <p className="bio">I'm Taha, a Computer Engineering graduate and master’s student based in Paris. I bring together technical project as a generative AI and visual media producer.</p>
-            <div className="hero-actions"><a className="button primary" href="#work">Explore My Work</a><a className="button secondary" href={cvUrl} download>Download CV <span className="sr-only"> (PDF)</span></a></div>
+            <div className="hero-actions"><a className="button primary" href="#engineering">Explore My Work</a><a className="button secondary" href={cvUrl} download>Download CV <span className="sr-only"> (PDF)</span></a></div>
           </div>
           <div className="portrait-frame"><img className="hero-portrait" src="/media/taha-portrait-emerald.png" alt="Portrait of Taha Pourhassani" width="1254" height="1254" fetchPriority="high" /></div>
           </div>
-          <div className="hero-bottom"><span>ENGINEERING × CREATIVE INTELLIGENCE</span><a href="#work">Scroll to explore <span aria-hidden="true">↓</span></a></div>
+          <div className="hero-bottom"><span>ENGINEERING × CREATIVE INTELLIGENCE</span><a href="#about">Scroll to explore <span aria-hidden="true">↓</span></a></div>
         </div>
       </section>
+      <section id="about" className="about wrap" aria-labelledby="about-title"><p className="eyebrow">01 / About me</p><div className="about-grid"><div><h2 id="about-title">Background</h2><div className="disciplines"><span>Computer Engineering</span><span>Generative AI</span><span>Visual Media</span></div></div><div className="about-copy"><p>I’m Taha Pourhassani, a Computer Engineering graduate currently studying Telecommunication and Network at Le Cnam in Paris.</p><p>My work connects technical problem-solving with visual storytelling. At ASA Advertising Agency, I created social media posts, Instagram reels and AI-assisted content within a team serving more than 20 clients. I also designed large-format billboards displayed around the city.</p><p>Alongside creative production, my technical work spans Python networking, inventory management and AVR microcontroller systems.</p><a className="text-link" href="#resume">Read my resume <Arrow /></a></div></div></section>
+      <Engineering onViewResearch={() => openProject(projects.find(project => project.slides))} />
+      <Resume />
+      <Experience />
       <section id="work" className="work wrap" aria-labelledby="work-title">
-        <div className="section-top"><div><p className="eyebrow">01 / Selected work</p><h2 id="work-title">Projects &amp; <em>Productions</em></h2></div><p className="section-intro">From understanding intelligence<br />to creating with it.</p></div>
+        <div className="section-top"><div><p className="eyebrow">05 / Selected media</p><h2 id="work-title">Creative Projects &amp; <em>Productions</em></h2></div><p className="section-intro">From understanding intelligence<br />to creating with it.</p></div>
         <div className="project-grid">
-          {projects.map(project => <article className="project" key={project.id}>
+          {projects.filter(project => !project.slides).map(project => <article className="project" key={project.id}>
             <button className={`project-cover ${project.video ? 'film-cover' : ''}`} onClick={() => openProject(project)} aria-label={`View ${project.title}`}>
               <ProjectCover project={project} />
               <span className="cover-number">{project.id}</span><span className="cover-action">View</span>
@@ -132,13 +134,11 @@ function App() {
           </article>)}
         </div>
       </section>
-      <section id="about" className="about wrap" aria-labelledby="about-title"><p className="eyebrow">02 / About me</p><div className="about-grid"><div><h2 id="about-title">Background</h2><div className="disciplines"><span>Computer Engineering</span><span>Generative AI</span><span>Visual Media</span></div></div><div className="about-copy"><p>I’m Taha Pourhassani, a Computer Engineering graduate currently studying Telecommunication and Network at Le Cnam in Paris.</p><p>My work connects technical problem-solving with visual storytelling. At ASA Advertising Agency, I created social media posts, Instagram reels and AI-assisted content within a team serving more than 20 clients. I also designed large-format billboards displayed around the city.</p><p>Alongside creative production, my technical work spans Python networking, inventory management and AVR microcontroller systems. My final academic project explored biomedical NLP through the study and presentation of an existing research case study.</p><a className="text-link" href="#resume">Read my resume <Arrow /></a></div></div></section>
-      <Resume />
-      <section id="contact" className="contact wrap" aria-labelledby="contact-title"><p className="eyebrow">04 / Connect</p><div className="contact-row"><div><h2 id="contact-title">Let’s make<br /><em>something matter.</em></h2><p className="contact-note">For creative work, technical projects or a conversation.</p></div><div className="contact-options"><a className="button primary" href="mailto:pourhasani80@gmail.com">Email me</a><SocialLinks /></div></div></section>
+      <section id="contact" className="contact wrap" aria-labelledby="contact-title"><p className="eyebrow">06 / Connect</p><div className="contact-row"><div><h2 id="contact-title">Let’s make<br /><em>something matter.</em></h2><p className="contact-note">For creative work, technical projects or a conversation.</p></div><div className="contact-options"><a className="button primary" href="mailto:pourhasani80@gmail.com">Email me</a><SocialLinks /></div></div></section>
     </main>
     <footer className="wrap footer"><a className="wordmark" href="#" aria-label="Taha Pourhassani home">TP<span>.</span></a><p>© {new Date().getFullYear()} Taha Pourhassani</p><a href="#main">Back to top ↑</a></footer>
     <dialog ref={dialog} aria-labelledby="project-dialog-title" className="project-dialog" onClick={e => { if(e.target === e.currentTarget) closeProject() }} onCancel={closeProject}>
-      {active && <div className="dialog-content"><button className="close-dialog" onClick={closeProject} aria-label="Close project">✕</button><p className="eyebrow">{active.category}</p><h2 id="project-dialog-title">{active.title}</h2><ProjectMedia key={active.id} project={active} /><p className="media-caption">{active.caption}</p><p className="detail-role">{active.role}</p><p className="detail-copy">{active.detail}</p>{active.source && <a className="source-link" href={active.source} target="_blank" rel="noreferrer">Read the original Microsoft/Miroculus case study ↗</a>}<div className="disciplines">{active.tags.map(tag=><span key={tag}>{tag}</span>)}</div></div>}
+      {active && <div className="dialog-content"><button className="close-dialog" onClick={closeProject} aria-label="Close project">✕</button><p className="eyebrow">{active.category}</p><h2 id="project-dialog-title">{active.title}</h2><ProjectMedia key={active.id} project={active} /><p className="media-caption">{active.caption}</p><p className="detail-role">{active.role}</p>{!active.slides && <p className="detail-copy">{active.detail}</p>}{active.source && <a className="source-link" href={active.source} target="_blank" rel="noreferrer">Read the original Microsoft/Miroculus case study ↗</a>}<div className="disciplines">{active.tags.map(tag=><span key={tag}>{tag}</span>)}</div></div>}
     </dialog>
   </>
 }
