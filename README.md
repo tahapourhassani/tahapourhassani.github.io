@@ -24,7 +24,7 @@ npm run preview
 
 ## Current milestone
 
-Portfolio order: portrait introduction, Background, visible Engineering Projects, Education & Skills (including individual language rows), Experience & Leadership, Creative Projects & Productions, Connect. Technical work order: timetable automation, networking (RTT and proxy), warehouse management, AVR. NLP is the fourth item in the lower Projects & Productions gallery, after the three film projects, with one description and its presentation accessible through the cover. CV remains unchanged.
+Portfolio order: portrait introduction, Background, visible Engineering Projects, Education & Skills (including individual language rows), Experience & Leadership, Creative Projects & Productions, Connect. Technical work order: timetable automation, networking (RTT and proxy), warehouse management, AVR. NLP has its description in Engineering Projects and a presentation-only card as the fourth item in the lower Projects & Productions gallery. No description or role paragraph is repeated below that presentation card. CV remains unchanged.
 
 Both CV buttons use the stable URL `/resume/Taha-Pourhassani-CV.pdf`. The candidate PDF is copied unchanged from the latest one-page, photo-free English CV with dark emerald headings. Its SHA-256 is `1b419c3153b26faa00bd40383bd152fb8e4ca19105894d0becc952e4b28efa14`. Do not regenerate it from older CV scripts or Word drafts. The user must approve this preview before publication.
 
