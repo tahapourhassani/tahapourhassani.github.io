@@ -19,3 +19,5 @@ Use case: stylized-concept. Asset type: cinematic personal portfolio website her
 ## Portrait
 
 `taha-portrait.jpg` is the user-supplied portrait embedded in the earlier English CV. Original JPEG preserved; circular display is applied with CSS. The downloadable current CV remains photo-free.
+
+`taha-portrait-emerald.png` is an AI-assisted background replacement of the original portrait, requested to match the navy/emerald website theme. Original photo retained.

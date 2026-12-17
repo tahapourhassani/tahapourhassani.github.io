@@ -124,7 +124,7 @@ function App() {
             <p className="bio">I’m Taha, a Computer Engineering graduate and master’s student based in Paris. My work brings together technical projects, generative AI and visual media production.</p>
             <div className="hero-actions"><a className="button primary" href="#engineering">Explore technical work</a><a className="button secondary" href={cvUrl} download>Download CV <span className="sr-only"> (PDF)</span></a></div>
           </div>
-          <div className="portrait-frame"><img className="hero-portrait" src="/media/taha-portrait.jpg" alt="Portrait of Taha Pourhassani" width="600" height="600" fetchPriority="high" /></div>
+          <div className="portrait-frame"><img className="hero-portrait" src="/media/taha-portrait-emerald.png" alt="Portrait of Taha Pourhassani" width="600" height="600" fetchPriority="high" /></div>
           </div>
           <div className="hero-bottom"><span>NETWORKS / SOFTWARE / AUTOMATION</span><a href="#resume">Explore my background</a></div>
         </div>
