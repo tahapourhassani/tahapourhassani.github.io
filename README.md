@@ -24,15 +24,15 @@ npm run preview
 
 ## Current milestone
 
-The portfolio includes four project panels, a four-slide research gallery, three playable films, About, a complete online Resume and email/LinkedIn/GitHub contact links. Both CV buttons download `public/resume/Taha-Pourhassani-CV.pdf`.
+The English portfolio leads with the M1 Telecommunications and Networks direction and an engineering internship objective. Content order: education and technical capabilities; four technical work areas; professional experience and leadership; supporting project media; contact links. The timetable automation project is visible without expanding a disclosure.
 
-The public PDF is exported directly from the user's final approved Word CV, kept outside this repository. For future updates, export that Word document without rebuilding from earlier draft scripts. The current education entry is M1, September 2026–September 2027 expected. No phone number, street address or third-party reference details are published.
+Both CV buttons use the stable URL `/resume/Taha-Pourhassani-CV.pdf`. The candidate PDF is copied unchanged from the latest one-page, photo-free English CV with dark emerald headings. Its SHA-256 is `1b419c3153b26faa00bd40383bd152fb8e4ca19105894d0becc952e4b28efa14`. Do not regenerate it from older CV scripts or Word drafts. The user must approve this preview before publication.
 
 Build with `npm run build`. GitHub Actions builds and deploys `dist` to GitHub Pages on pushes to `main`. Live address: https://tahapourhassani.github.io/.
 
 ## Validation
 
-Check desktop, tablet and mobile widths for horizontal overflow and image loading. Check navigation, both PDF downloads, the engineering-project disclosure, all four research slides, video playback metadata and dialog closing by button/Escape. Confirm the downloaded CV matches the approved Word source and review its pages after any export.
+Production build and desktop/tablet/mobile checks cover widths 1440, 1024, 768, 390 and 320: content order, image loading, horizontal overflow, navigation and eight social links. Both downloaded PDFs must match the source file byte-for-byte. Check the research presentation from its technical card and media cover, all four slides, three playable videos, dialog closing, and keyboard skip navigation.
 
 ## Public content boundaries
 
