@@ -15,3 +15,7 @@ Use case: stylized-concept. Asset type: cinematic personal portfolio website her
 
 - `automotive-cover.png`: user-supplied test cover, Black Toyota SUV on a Sunlit Forest Road.png, selected November 8, 2026. Replaces the extracted film frame as the displayed cover.
 - `tabriz-cover.png`: user-supplied test cover, Tabriz Clock Tower Perfume Advertisement.png, selected November 8, 2026. Replaces the extracted film frame as the displayed cover.
+
+## Portrait
+
+`taha-portrait.jpg` is the user-supplied portrait embedded in the earlier English CV. Original JPEG preserved; circular display is applied with CSS. The downloadable current CV remains photo-free.

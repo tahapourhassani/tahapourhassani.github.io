@@ -115,15 +115,16 @@ function App() {
     </header>
     <main id="main">
       <section className="hero" aria-labelledby="hero-title">
-        <img className="hero-art" src="/media/moai-hero.jpg" alt="Cinematic Moai stone sculpture with emerald lighting and a distant Eiffel Tower" fetchPriority="high" />
-        <div className="hero-shade" />
         <div className="wrap hero-inner">
+          <div className="hero-main">
           <div className="hero-copy">
-            <p className="eyebrow"><span className="status-dot" /> Paris, France <span className="eyebrow-divider">/</span> Engineering internship</p>
+            <p className="eyebrow"><span className="status-dot" /> Paris, France <span className="eyebrow-divider">/</span> Technology meets imagination</p>
             <h1 id="hero-title">Taha<br /><span>Pourhassani</span></h1>
             <p className="headline">M1 Telecommunications and Networks</p><p className="engineering-direction">Networking · Software development · Automation</p>
-            <p className="bio">I’m seeking an engineering internship focused on reliable applications, networked systems and practical automation. I want to contribute to useful tools and clearer digital workflows while gaining hands-on industry experience.</p>
+            <p className="bio">I’m Taha, a Computer Engineering graduate and master’s student based in Paris. My work brings together technical projects, generative AI and visual media production.</p>
             <div className="hero-actions"><a className="button primary" href="#engineering">Explore technical work</a><a className="button secondary" href={cvUrl} download>Download CV <span className="sr-only"> (PDF)</span></a></div>
+          </div>
+          <div className="portrait-frame"><img className="hero-portrait" src="/media/taha-portrait.jpg" alt="Portrait of Taha Pourhassani" width="600" height="600" fetchPriority="high" /></div>
           </div>
           <div className="hero-bottom"><span>NETWORKS / SOFTWARE / AUTOMATION</span><a href="#resume">Explore my background</a></div>
         </div>

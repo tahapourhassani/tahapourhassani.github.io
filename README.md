@@ -24,7 +24,7 @@ npm run preview
 
 ## Current milestone
 
-The English portfolio leads with the M1 Telecommunications and Networks direction and an engineering internship objective. Content order: education and technical capabilities; four technical work areas; professional experience and leadership; supporting project media; contact links. The timetable automation project is visible without expanding a disclosure.
+The English portfolio leads with the M1 Telecommunications and Networks direction and a general background introduction, without an internship objective. The hero uses the user’s existing portrait in a circular frame in place of the statue/Eiffel background. Content order: education and technical capabilities; four technical work areas; professional experience and leadership; supporting project media; contact links. The timetable automation project is visible without expanding a disclosure.
 
 Both CV buttons use the stable URL `/resume/Taha-Pourhassani-CV.pdf`. The candidate PDF is copied unchanged from the latest one-page, photo-free English CV with dark emerald headings. Its SHA-256 is `1b419c3153b26faa00bd40383bd152fb8e4ca19105894d0becc952e4b28efa14`. Do not regenerate it from older CV scripts or Word drafts. The user must approve this preview before publication.
 
